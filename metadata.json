@@ -1,0 +1,7 @@
+{
+  "name": "Remix: Aether Finance",
+  "description": "A futuristic, AI-powered expense tracker with gamified financial discipline, OCR scanning, and intelligent forecasting.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
